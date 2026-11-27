@@ -20,4 +20,4 @@ if not os.path.exists("tools/webfilesbuilder/.no_web_update"):
 
     env.Execute("npm install")
 
-    env.Execute("npx gulp")
+    env.Execute("node gulp.js")
